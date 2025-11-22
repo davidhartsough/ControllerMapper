@@ -6,13 +6,31 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		0984DC612ECD80B9003F9134 /* IOKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 0984DC602ECD80B9003F9134 /* IOKit.framework */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXFileReference section */
 		0984DC3C2ECC84C6003F9134 /* ControllerMapper.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = ControllerMapper.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		0984DC602ECD80B9003F9134 /* IOKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = IOKit.framework; path = System/Library/Frameworks/IOKit.framework; sourceTree = SDKROOT; };
 /* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		0984DC632ECD8116003F9134 /* Exceptions for "ControllerMapper" folder in "ControllerMapper" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = 0984DC3B2ECC84C6003F9134 /* ControllerMapper */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
 		0984DC3E2ECC84C6003F9134 /* ControllerMapper */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				0984DC632ECD8116003F9134 /* Exceptions for "ControllerMapper" folder in "ControllerMapper" target */,
+			);
 			path = ControllerMapper;
 			sourceTree = "<group>";
 		};
@@ -23,6 +41,7 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				0984DC612ECD80B9003F9134 /* IOKit.framework in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -33,6 +52,7 @@
 			isa = PBXGroup;
 			children = (
 				0984DC3E2ECC84C6003F9134 /* ControllerMapper */,
+				0984DC5F2ECD80B9003F9134 /* Frameworks */,
 				0984DC3D2ECC84C6003F9134 /* Products */,
 			);
 			sourceTree = "<group>";
@@ -43,6 +63,14 @@
 				0984DC3C2ECC84C6003F9134 /* ControllerMapper.app */,
 			);
 			name = Products;
+			sourceTree = "<group>";
+		};
+		0984DC5F2ECD80B9003F9134 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				0984DC602ECD80B9003F9134 /* IOKit.framework */,
+			);
+			name = Frameworks;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
@@ -251,10 +279,12 @@
 				CODE_SIGN_STYLE = Automatic;
 				COMBINE_HIDPI_IMAGES = YES;
 				CURRENT_PROJECT_VERSION = 1;
-				ENABLE_APP_SANDBOX = YES;
+				ENABLE_APP_SANDBOX = NO;
 				ENABLE_PREVIEWS = YES;
-				ENABLE_USER_SELECTED_FILES = readonly;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = ControllerMapper/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "Controller Mapper";
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.utilities";
 				INFOPLIST_KEY_NSHumanReadableCopyright = "";
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
@@ -281,10 +311,12 @@
 				CODE_SIGN_STYLE = Automatic;
 				COMBINE_HIDPI_IMAGES = YES;
 				CURRENT_PROJECT_VERSION = 1;
-				ENABLE_APP_SANDBOX = YES;
+				ENABLE_APP_SANDBOX = NO;
 				ENABLE_PREVIEWS = YES;
-				ENABLE_USER_SELECTED_FILES = readonly;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = ControllerMapper/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "Controller Mapper";
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.utilities";
 				INFOPLIST_KEY_NSHumanReadableCopyright = "";
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",

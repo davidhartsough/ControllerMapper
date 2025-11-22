@@ -1,10 +1,3 @@
-//
-//  ContentView.swift
-//  ControllerMapper
-//
-//  Created by Dave Hartsough on 11/18/25.
-//
-
 import SwiftUI
 
 struct ContentView: View {
